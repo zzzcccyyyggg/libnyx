@@ -196,6 +196,12 @@ pub struct auxilary_buffer_result_s {
     pub runtime_usec: u32,
     pub runtime_sec: u32,
 
+    pub pmb_checkpoint_seen: u8,
+    pub pmb_checkpoint_kind: u8,
+    pub pmb_checkpoint_count: u16,
+    pub pmb_checkpoint_id_hash: u32,
+    pub pmb_checkpoint_level_hash: u32,
+
 }
 
 #[repr(C, packed(1))]
